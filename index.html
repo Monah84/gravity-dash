@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gravity Dash - iOS Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #fff;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            background: linear-gradient(45deg, #00d9ff, #00ff88);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .tagline {
+            font-size: 1.2rem;
+            color: #aaa;
+        }
+        .section {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+        }
+        h2 {
+            color: #00d9ff;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        p {
+            color: #ccc;
+            margin-bottom: 15px;
+        }
+        ul {
+            color: #ccc;
+            margin-left: 20px;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        .tech-badge {
+            display: inline-block;
+            background: rgba(0, 217, 255, 0.2);
+            color: #00d9ff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
+        }
+        .links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+        .links a {
+            color: #00ff88;
+            text-decoration: none;
+            padding: 10px 20px;
+            border: 1px solid #00ff88;
+            border-radius: 8px;
+            transition: all 0.3s;
+        }
+        .links a:hover {
+            background: #00ff88;
+            color: #1a1a2e;
+        }
+        .heart {
+            color: #ff6b6b;
+        }
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Gravity Dash</h1>
+            <p class="tagline">Flip gravity. Dodge obstacles. Beat your high score.</p>
+        </header>
+
+        <div class="section">
+            <h2>About the Game</h2>
+            <p>Gravity Dash is a fast-paced endless runner where you control gravity to navigate through obstacles. Tap to flip between floor and ceiling as you dash through an ever-changing world.</p>
+            <p>Features:</p>
+            <ul>
+                <li><strong>Classic Mode</strong> - 3 lives, test your skills</li>
+                <li><strong>Perfect Mode</strong> - One hit and you're out</li>
+                <li><strong>Power-ups</strong> - Shield, Magnet, and Slow-Mo</li>
+                <li><strong>Game Center</strong> - Compete on global leaderboards</li>
+                <li><strong>Lives System</strong> - Regenerates over time</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Built With</h2>
+            <p>This game was developed using modern technologies:</p>
+            <div style="margin-top: 15px;">
+                <span class="tech-badge">Swift</span>
+                <span class="tech-badge">UIKit</span>
+                <span class="tech-badge">HTML5 Canvas</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">WKWebView</span>
+                <span class="tech-badge">Game Center</span>
+                <span class="tech-badge">Google AdMob</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Why This Game Exists</h2>
+            <p class="heart">This game was created with love to help raise funds for Elevidys treatment for a child fighting Duchenne Muscular Dystrophy (DMD). Every bit of support helps in this journey.</p>
+        </div>
+
+        <div class="section">
+            <h2>Links</h2>
+            <div class="links">
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="support.html">Support</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Theronix. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
